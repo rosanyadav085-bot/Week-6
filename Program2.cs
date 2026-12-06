@@ -3,14 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 namespace htel
 {
     internal class Program
     {
         static void Main(string[] args)
-
-
 
         {
 
@@ -94,8 +91,8 @@ namespace htel
             }
 
             //displaying the data in form of table
-            Console.WriteLine("\t\t\tSummery of reservation");
-            Console.WriteLine("Name\t\t\tNumber of room\t\tRoom service\t\tCharge");
+            Console.WriteLine("\t\t\t Summary of Reservations");            
+            Console.WriteLine("Name \t\t\t Nights \t\t Room Service \t\t Charge");            
             for (int j = 0; j < i; j++)
             {
                 Console.WriteLine(name [j]+ "\t\t\t"+ night[j]+"\t\t\t"+ roomservice[j]+"\t\t"+ costlist[j]);
