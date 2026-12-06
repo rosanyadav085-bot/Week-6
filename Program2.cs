@@ -75,7 +75,7 @@ namespace htel
                 //printing results
                 Console.WriteLine("Total price for "+ Name+ " is $"+ cost);
                 
-                i = i + 1;
+                i += 1;
 
                 //taking input to quit or continue
                 Console.WriteLine("________________________________________");
